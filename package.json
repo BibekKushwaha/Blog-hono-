@@ -1,0 +1,17 @@
+{
+  "name": "medium-blog",
+  "version": "1.0.0",
+  "description": "Medium-like blog backend using Hono, Prisma, and Cloudflare Workers",
+  "main": "entry point: (index.js)",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "hono",
+    "prisma",
+    "cloudflare-workers",
+    "backend"
+  ],
+  "author": "",
+  "license": "MIT"
+}
